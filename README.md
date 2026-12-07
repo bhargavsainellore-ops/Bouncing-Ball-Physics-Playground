@@ -57,6 +57,13 @@ Refer to the project report for the physics concepts, implementation details, te
 ---
 
 **Developed as a college project.**
+
+## 🌐 Live Demo
+
+**Try the simulation online:** [Bouncing Ball Physics Playground](https://bhargavsainellore-ops.github.io/Bouncing-Ball-Physics-Playground/)
+
+Explore the interactive bouncing ball simulation directly in your browser — no installation required!
+
 ## 📸 Project Screenshots
 
 ### Welcome Screen
