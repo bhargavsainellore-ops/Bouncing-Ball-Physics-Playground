@@ -60,7 +60,7 @@ Refer to the project report for the physics concepts, implementation details, te
 ## 📸 Project Screenshots
 
 ### Welcome Screen
-![Welcome Screen](images/welcome-screen.webp)
+![Welcome Screen](images/welcome-screen.webp.png)
 
 ### Physics Simulation
-![Physics Simulation](images/simulation.webp)
+![Physics Simulation](images/simulation.webp.png)
