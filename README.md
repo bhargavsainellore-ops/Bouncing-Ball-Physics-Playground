@@ -57,3 +57,10 @@ Refer to the project report for the physics concepts, implementation details, te
 ---
 
 **Developed as a college project.**
+## 📸 Project Screenshots
+
+### Welcome Screen
+![Welcome Screen](images/welcome-screen.webp)
+
+### Physics Simulation
+![Physics Simulation](images/simulation.webp)
